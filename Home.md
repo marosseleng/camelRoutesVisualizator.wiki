@@ -7,4 +7,4 @@ As a promise, here is more pleasant version of an application, hosted on Red Hat
 
 <https://visualizator-marosseleng.rhcloud.com>
 
-Instructions, how to use the applications can be found on a [wiki page](https://github.com/maroselo/visualizator/wiki/Instructions).
+Instructions, how to use the applications can be found on a [wiki page](https://github.com/maroselo/visualizator/wiki/How-to-use-it).
