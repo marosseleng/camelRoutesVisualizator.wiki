@@ -2,13 +2,13 @@ Documentation to all java classes and methods can be found inside the documentat
 
 Brief description of XML Schema, that validates uploaded XML files:
 
-XML file, **must** contain **exactly 1** root element `<beans>`.
+-XML file, **must** contain **exactly 1** root element `<beans>`.
 
-Inside `<beans>`, there must be **at least 1** element `<bean>`, and **exactly 1** element `<camelContext>`.
+-Inside `<beans>`, there must be **at least 1** element `<bean>`, and **exactly 1** element `<camelContext>`.
 
-Inside `<bean>` must occur **at least 1** element `<property>`, which describes property of a bean.
+-Inside `<bean>` must occur **at least 1** element `<property>`, which describes property of a bean.
 
-Inside `<camelContext>` must occur **exactly 1** element `<route>` with **exactly 1** element `<from>` and unbounded number of elements `<to>`. 
+-Inside `<camelContext>` must occur **exactly 1** element `<route>` with **exactly 1** element `<from>` and unbounded number of elements `<to>`. 
 
 To see some pre-written XML files, see the folder `src/main/resources/routes`.
 
