@@ -1,6 +1,6 @@
 So, after launching an application, you should be looking at something like this:
 
-![Main page](https://github.com/maroselo/visualizator/images/main_page.png)
+![Main page](https://raw.githubusercontent.com/maroselo/visualizator/master/images/main_page.png)
 
 If you don't see this page on your machine, probably you have done something wrong.
 
@@ -10,10 +10,10 @@ If you don't see this page on your machine, probably you have done something wro
 
 3.Press the SEND button.
 
-![Upload](https://github.com/maroselo/visualizator/images/upload.png)
+![Upload](https://raw.githubusercontent.com/maroselo/visualizator/master/images/upload.png)
 
 Now, the application is to validate your `xml` and transform it to result `svg` file.
 
 After this, new tab should be opened with `svg` image drawn in it:
 
-![Result](https://github.com/maroselo/visualizator/images/result.png)
+![Result](https://raw.githubusercontent.com/maroselo/visualizator/master/images/result.png)
